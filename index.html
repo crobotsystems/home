@@ -9,14 +9,15 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
-    <title>CrobotLabs | AI Automatizacija Korisničkih Upita, Termina i E-pošte</title>
+    <title>AVA | Virtualni asistent za zakazivanje termina | CrobotLabs</title>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#041f22"/><rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="#14b8a6" stroke-opacity="0.55" stroke-width="1.5"/><path d="M10 12h.01M16 12h.01M22 12h.01M11 18H8a2 2 0 01-2-2V9a2 2 0 012-2h16a2 2 0 012 2v7a2 2 0 01-2 2h-6l-4 4v-4z" fill="none" stroke="#5eead4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="mask-icon" href="favicon.svg" color="#7a5cff">
     
     <!-- Osnovne SEO meta oznake -->
-    <meta name="description" content="CrobotLabs razvija pouzdane AI asistente za automatizaciju korisničkih upita, dogovaranje sastanaka u kalendaru i trijažu e-pošte za tvrtke u Hrvatskoj. Uredna komunikacija uz ljudski nadzor.">
-    <meta name="keywords" content="AI automatizacija, automatizacija korisničkih upita, dogovaranje termina, e-mail automatizacija, AI asistent za poslovanje, automatizacija ureda Hrvatska, Zagreb, CrobotLabs">
+    <meta name="description" content="AVA je AI asistent koji dogovara termine s klijentima kroz chat, sprema ih u Google Kalendar i šalje e-mail obavijesti. Instalacija 147,50 €, pretplata 10 € mjesečno.">
+    <meta name="keywords" content="AVA, virtualni asistent, zakazivanje termina, chatbot za termine, Google Kalendar, rezervacije online, CrobotLabs, Zagreb">
     <meta name="author" content="CrobotLabs">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="theme-color" content="#000000" id="meta-theme-color">
@@ -26,109 +27,142 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="hr_HR">
     <meta property="og:site_name" content="CrobotLabs">
-    <meta property="og:title" content="CrobotLabs — Automatizacija korisničkih upita, termina i e-pošte">
-    <meta property="og:description" content="Diskretni AI asistenti koji razvrstavaju e-poštu, pripremaju točne odgovore na upite klijenata i usklađuju sastanke s vašim kalendarom.">
+    <meta property="og:title" content="AVA — AI asistent za zakazivanje termina">
+    <meta property="og:description" content="Klijenti rezerviraju, mijenjaju i otkazuju termine kroz chat. Termini se spremaju u Google Kalendar, a e-mail stiže objema stranama.">
     <meta property="og:url" content="https://crobotlabs.hr/">
 
     <!-- Twitter Card SEO -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="CrobotLabs — AI Automatizacija Poslovne Komunikacije">
-    <meta name="twitter:description" content="Automatizacija korisničkih upita, kalendara i e-mail sandučića bez ručnog prepisivanja, uz potpuni ljudski nadzor.">
+    <meta name="twitter:title" content="AVA — AI asistent za termine">
+    <meta name="twitter:description" content="Chat asistent koji dogovara termine i upisuje ih u Google Kalendar. Isprobajte uživo.">
 
     <!-- Strukturirani podaci (JSON-LD Schema.org za usluge, organizaciju i FAQ) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "ProfessionalService",
+      "@id": "https://crobotlabs.hr/#organization",
+      "name": "CrobotLabs",
+      "url": "https://crobotlabs.hr/",
+      "email": "crobotsystems@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Zagreb",
+        "addressCountry": "HR"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://crobotlabs.hr/#ava",
+      "name": "AVA (Appointments Virtual Assistant)",
+      "description": "AI chat asistent koji dogovara termine s klijentima, sprema ih u Google Kalendar i šalje e-mail obavijesti objema stranama.",
+      "brand": {
+        "@id": "https://crobotlabs.hr/#organization"
+      },
+      "offers": [
         {
-          "@type": "ProfessionalService",
-          "@id": "https://crobotlabs.hr/#organization",
-          "name": "CrobotLabs",
-          "url": "https://crobotlabs.hr/",
-          "email": "crobotsystems@gmail.com",
-          "description": "Specijalizirani studio za izradu nadziranih AI sustava za automatizaciju korisničkih upita, dogovaranje termina i organizaciju e-pošte.",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Zagreb",
-            "addressCountry": "HR"
-          },
-          "areaServed": {
-            "@type": "Country",
-            "name": "Hrvatska"
-          },
-          "knowsAbout": [
-            "AI automatizacija poslovanja",
-            "Automatizacija korisničke podrške",
-            "Upravljanje kalendarom i terminima",
-            "Automatizacija e-pošte"
-          ]
+          "@type": "Offer",
+          "name": "Instalacija",
+          "price": "147.50",
+          "priceCurrency": "EUR"
         },
         {
-          "@type": "Service",
-          "@id": "https://crobotlabs.hr/#service",
-          "name": "Automatizacija korisničkih upita, termina i e-pošte",
-          "provider": {
-            "@id": "https://crobotlabs.hr/#organization"
-          },
-          "serviceType": "Business Process Automation",
-          "description": "Integracija AI asistenata s Gmail, Outlook, Google Calendar i web kanalima za pripremu nacrta odgovora i zakazivanje sastanaka."
+          "@type": "Offer",
+          "name": "Mjesečna pretplata",
+          "price": "10.00",
+          "priceCurrency": "EUR"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Što AVA točno radi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AVA je chat asistent za dogovaranje termina. Klijenti kroz razgovor rezerviraju, mijenjaju i otkazuju termine, a AVA ih sprema u Google Kalendar i šalje e-mail obavijest objema stranama."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://crobotlabs.hr/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Šalje li AI sustav odgovore klijentima potpuno samostalno bez provjere?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Ne nužno. Sustav u početnoj fazi radi u načinu pripreme nacrta (draft) u vašem e-mail sandučiću, gdje djelatnik jednim klikom pregledava i šalje odgovor. Tek kada se uvjerite u točnost pravila, rutinski upiti i potvrde termina mogu se slati automatski."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "S kojim kalendarima i e-mail sustavima se CrobotLabs rješenja povezuju?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Rješenja se izravno povezuju s najčešćim poslovnim alatima uključujući Google Workspace (Gmail, Google Calendar) i Microsoft 365 (Outlook), kao i s web obrascima na vašoj stranici te postojećim CRM sustavima."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Jesu li poslovni e-mailovi i podaci klijenata zaštićeni?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Da. Povezivanje se vrši putem službenih sigurnosnih protokola s minimalno potrebnim ovlastima, a vaša poslovna korespondencija i dokumentacija ne koriste se za treniranje javnih AI modela."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Mogu li i ja upravljati rasporedom kroz chat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. Vlasnici kroz razgovor pregledavaju raspored te mijenjaju ili otkazuju termine, kao da imaju osobnog asistenta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Što uključuje cijena?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Instalacija iznosi 147,50 € (jednokratno, porez uključen), a mjesečna pretplata 10 €."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Koji kalendar AVA koristi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AVA sprema termine u Google Kalendar, a e-mail obavijesti stižu klijentu i vlasniku."
+          }
         }
       ]
     }
+  ]
+}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
     <script>
-        try { if (localStorage.getItem('crobotlabs-theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (_) {}
+        try { const th = localStorage.getItem('crobotlabs-theme'); if (['light', 'sunset', 'ocean'].includes(th)) document.documentElement.setAttribute('data-theme', th); } catch (_) {}
     </script>
     <style>
         :root {
-            --bg: #000000; --panel: #0b1012; --panel-2: #121a1d; --line: #1f2c30; --line-2: #35484e;
-            --ink: #f1f8f7; --ink-2: #a9bcbd; --ink-3: #7b9093;
-            --teal: #17e0c4; --teal-ink: #5ff0da; --on-teal: #002b25;
-            --amber: #ffab3d; --blue: #7c8cff;
-            --header: rgba(0,0,0,.76);
+            --bg: #000000; --panel: #0c0b1a; --panel-2: #17152e; --line: #28244a; --line-2: #48427a;
+            --ink: #f8f7ff; --ink-2: #c3bfe3; --ink-3: #928dba;
+            --teal: #00f5c8; --teal-ink: #3dffd8; --on-teal: #00221c;
+            --blue: #7a5cff; --pink: #ff2e9a; --amber: #ffc014; --sky: #22c3ff;
+            --grad: linear-gradient(100deg, #00f5c8, #22c3ff 55%, #a98bff); --on-grad: #050318;
+            --header: rgba(0,0,0,.74);
             --display: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
             --body: 'Instrument Sans', 'Inter', system-ui, sans-serif;
             --wrap: 1200px;
         }
         [data-theme="light"] {
-            --bg: #eef4f3; --panel: #ffffff; --panel-2: #f2f7f7; --line: #d3e0df; --line-2: #a9c0bf;
-            --ink: #08191b; --ink-2: #3f5558; --ink-3: #5a7073;
-            --teal: #007f6e; --teal-ink: #00705f; --on-teal: #ffffff;
-            --amber: #a85800; --blue: #3f4fd0;
-            --header: rgba(238,244,243,.82);
+            --bg: #f6f4ff; --panel: #ffffff; --panel-2: #f0ecff; --line: #ddd5fb; --line-2: #b4a6ec;
+            --ink: #110a30; --ink-2: #453d6b; --ink-3: #635a8c;
+            --teal: #007d6c; --teal-ink: #006e5f; --on-teal: #ffffff;
+            --blue: #4a24e8; --pink: #d4006e; --amber: #b25400; --sky: #006fd6;
+            --grad: linear-gradient(100deg, #4a24e8, #9b14c9 52%, #d4006e); --on-grad: #ffffff;
+            --header: rgba(246,244,255,.82);
+        }
+        :root, [data-theme="dark"] { --contact-grad: linear-gradient(120deg, #00f5c8 0%, #22c3ff 40%, #b79bff 72%, #ff8ac4 100%); --sw: linear-gradient(135deg, #00f5c8, #7a5cff 55%, #ff2e9a); }
+        [data-theme="light"] { --contact-grad: linear-gradient(120deg, #7fffe6 0%, #8fdcff 40%, #cdb9ff 72%, #ffb3d9 100%); --sw: linear-gradient(135deg, #ffffff 45%, #b4a6ec); }
+        [data-theme="sunset"] {
+            --bg: #0d0206; --panel: #1a0b14; --panel-2: #27101d; --line: #3d1a2c; --line-2: #6b2d4a;
+            --ink: #fff6f1; --ink-2: #ebc8c9; --ink-3: #bd909a;
+            --teal: #ff8a3d; --teal-ink: #ffa768; --on-teal: #2a0a00;
+            --blue: #ff3d81; --pink: #c04dff; --amber: #ffd23f; --sky: #ff6b6b;
+            --grad: linear-gradient(100deg, #ffd23f, #ff7a45 50%, #ff2e7e); --on-grad: #1d0300;
+            --contact-grad: linear-gradient(120deg, #ffd23f 0%, #ff8a3d 40%, #ff3d81 75%, #c04dff 100%);
+            --sw: linear-gradient(135deg, #ffd23f, #ff7a45 50%, #ff2e7e);
+            --header: rgba(13,2,6,.76);
+        }
+        [data-theme="ocean"] {
+            --bg: #00060f; --panel: #071524; --panel-2: #0c2036; --line: #123252; --line-2: #25507d;
+            --ink: #f0f9ff; --ink-2: #b9d6ec; --ink-3: #88adc9;
+            --teal: #2de2ff; --teal-ink: #6bebff; --on-teal: #00212b;
+            --blue: #3d7bff; --pink: #2cf2b0; --amber: #ffd166; --sky: #2de2ff;
+            --grad: linear-gradient(100deg, #2cf2b0, #2de2ff 50%, #3d7bff); --on-grad: #00121f;
+            --contact-grad: linear-gradient(120deg, #2cf2b0 0%, #2de2ff 40%, #6a8dff 75%, #b38cff 100%);
+            --sw: linear-gradient(135deg, #2cf2b0, #2de2ff 50%, #3d7bff);
+            --header: rgba(0,6,15,.76);
         }
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
@@ -150,8 +184,8 @@
 
         .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 50px; padding: 12px 24px; border-radius: 999px; font-weight: 650; font-size: .96rem; border: 1px solid transparent; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, background-color .18s ease; }
         .btn:active { transform: scale(.975); }
-        .btn-primary { background: var(--teal); color: var(--on-teal); }
-        .btn-primary:hover { box-shadow: 0 0 0 5px color-mix(in srgb, var(--teal) 24%, transparent); }
+        .btn-primary { background: var(--grad); color: var(--on-grad); border: 0; }
+        .btn-primary:hover { box-shadow: 0 8px 34px -6px var(--blue), 0 0 0 4px color-mix(in srgb, var(--sky) 28%, transparent); }
         .btn-ghost { border-color: var(--line-2); background: color-mix(in srgb, var(--panel) 60%, transparent); }
         .btn-ghost:hover { border-color: var(--ink); }
         .btn-sm { min-height: 42px; padding: 8px 18px; font-size: .88rem; }
@@ -160,10 +194,10 @@
         header { position: sticky; top: 0; z-index: 40; background: var(--header); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
         .bar { height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
         .brand { display: flex; align-items: center; gap: 10px; font: 750 1.25rem var(--display); letter-spacing: -.02em; }
-        .brand i { width: 34px; height: 34px; border-radius: 10px 10px 10px 3px; background: var(--teal); color: var(--on-teal); display: grid; place-items: center; }
+        .brand i { width: 34px; height: 34px; border-radius: 10px 10px 10px 3px; background: var(--grad); color: var(--on-grad); display: grid; place-items: center; }
         .brand span span { font-weight: 400; color: var(--ink-2); }
         #desktop-nav { display: flex; gap: 30px; font-size: .92rem; color: var(--ink-2); }
-        #desktop-nav a { padding-block: 6px; background: linear-gradient(var(--teal), var(--teal)) 0 100% / 0 2px no-repeat; transition: background-size .25s ease, color .2s; }
+        #desktop-nav a { padding-block: 6px; background: var(--grad) 0 100% / 0 2px no-repeat; transition: background-size .25s ease, color .2s; }
         #desktop-nav a:hover { color: var(--ink); background-size: 100% 2px; }
         .controls { display: flex; align-items: center; gap: 8px; }
         .seg { display: inline-flex; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); }
@@ -176,6 +210,7 @@
         #mobile-menu.open { display: block; }
 
         /* Hero */
+        .hero::before { content: ''; position: absolute; inset: 0; z-index: -2; background: radial-gradient(48% 62% at 80% 38%, color-mix(in srgb, var(--blue) 46%, transparent), transparent 72%), radial-gradient(34% 46% at 98% 92%, color-mix(in srgb, var(--pink) 34%, transparent), transparent 72%), radial-gradient(38% 48% at 0% 100%, color-mix(in srgb, var(--teal) 22%, transparent), transparent 72%); }
         .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); isolation: isolate; }
         #field { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; display: block; }
         .hero-grid { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr); gap: 24px; align-items: center; min-height: min(860px, calc(100svh - 68px)); padding-block: 56px; }
@@ -190,45 +225,40 @@
         .facts dt { font-size: .85rem; color: var(--ink-3); }
         .facts dd { font-weight: 600; }
 
-        /* Live desk */
-        .desk { display: grid; grid-template-columns: .85fr 1.25fr .9fr; background: var(--panel); border: 1px solid var(--line); border-radius: 28px; overflow: hidden; box-shadow: 0 40px 100px -50px color-mix(in srgb, var(--teal) 55%, transparent); }
-        .pane { padding: 22px; min-width: 0; }
-        .pane + .pane { border-left: 1px solid var(--line); }
-        .pane-title { font-size: .86rem; color: var(--ink-3); margin-bottom: 16px; font-weight: 600; }
-        .msg { width: 100%; text-align: left; display: grid; gap: 2px; padding: 14px; border-radius: 14px; border: 1px solid transparent; margin-bottom: 8px; transition: background-color .2s, border-color .2s; }
-        .msg:hover { background: var(--panel-2); }
-        .msg[aria-pressed="true"] { background: var(--panel-2); border-color: var(--line-2); }
-        .msg strong { display: flex; justify-content: space-between; gap: 8px; font-size: .94rem; }
-        .msg small { color: var(--ink-2); font-size: .84rem; line-height: 1.4; }
-        .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--amber); flex: none; margin-top: 7px; }
-        .msg.done .dot { background: var(--teal); }
-        .quote { padding: 16px 18px; border-radius: 18px 18px 18px 4px; background: var(--panel-2); max-width: 92%; }
-        .reply { margin-top: 16px; margin-left: auto; max-width: 94%; border: 1.5px dashed var(--amber); border-radius: 18px 18px 4px 18px; padding: 16px 18px; min-height: 150px; transition: border-color .3s, background-color .3s; }
-        .reply.sent { border-style: solid; border-color: var(--teal); background: color-mix(in srgb, var(--teal) 10%, transparent); }
-        .status { font-size: .8rem; font-weight: 650; color: var(--amber); margin-bottom: 6px; }
-        .reply.sent .status { color: var(--teal-ink); }
-        #desk-reply { white-space: pre-line; min-height: 4.8em; }
-        .desk-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; margin-top: 16px; }
-        .btn:disabled { opacity: .45; cursor: default; box-shadow: none; }
-        .week { display: grid; gap: 8px; }
-        .slot { display: grid; grid-template-columns: 62px 1fr; align-items: center; gap: 10px; font-size: .84rem; color: var(--ink-3); }
-        .slot div { min-height: 48px; border-radius: 10px; border: 1px dashed var(--line); padding: 7px 12px; line-height: 1.3; display: flex; align-items: center; }
-        .slot.busy div { border-style: solid; background: var(--panel-2); }
-        .slot.new div { border: 1px solid var(--teal); background: var(--teal); color: var(--on-teal); font-weight: 650; animation: drop .55s cubic-bezier(.2,1.5,.4,1); }
-        @keyframes drop { from { transform: translateY(-18px) scale(1.08); opacity: 0; } }
-        .note { margin-top: 16px; font-size: .84rem; color: var(--ink-3); }
+        /* Živi AVA demo */
+        .demo { isolation: isolate; }
+        .demo::before { content: ''; position: absolute; inset: 0; z-index: -1; background: radial-gradient(42% 52% at 76% 48%, color-mix(in srgb, var(--pink) 28%, transparent), transparent 72%), radial-gradient(40% 50% at 12% 70%, color-mix(in srgb, var(--blue) 30%, transparent), transparent 72%); }
+        .demo-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); gap: clamp(32px, 6vw, 90px); align-items: start; }
+        .demo .head { margin-bottom: 34px; }
+        .roles { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .role { padding: 22px; border-radius: 20px; background: color-mix(in srgb, var(--c) 16%, var(--panel)); border: 1px solid var(--c); }
+        .role h3 { margin-bottom: 12px; }
+        .role li { padding-block: 7px; border-top: 1px solid color-mix(in srgb, var(--c) 40%, transparent); font-size: .93rem; }
+        .try { margin-top: 32px; }
+        .try p { font-weight: 650; margin-bottom: 12px; }
+        .prompts { display: grid; gap: 10px; justify-items: start; }
+        .prompts button { text-align: left; padding: 12px 18px; border-radius: 18px 18px 18px 4px; background: var(--panel-2); border: 1px solid var(--line-2); transition: border-color .2s, transform .2s; }
+        .prompts button:hover { border-color: var(--teal); transform: translateX(4px); }
+        .try small { display: block; margin-top: 12px; min-height: 1.6em; color: var(--ink-2); font-size: .86rem; }
+        .chat { padding: 3px; border-radius: 28px; background: var(--grad); box-shadow: 0 34px 100px -34px var(--blue); }
+        .chat-in { border-radius: 25px; overflow: hidden; background: var(--panel); }
+        .chat-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+        .chat-bar strong { display: block; line-height: 1.3; }
+        .chat-bar span { font-size: .82rem; color: var(--ink-3); }
+        .chat iframe { display: block; width: 100%; height: 620px; border: 0; background: #fff; }
+        .demo-note { margin-top: 14px; font-size: .84rem; color: var(--ink-3); }
 
         /* Hours analysis */
         .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
         .tabs button { padding: 11px 20px; border-radius: 999px; border: 1px solid var(--line-2); font-weight: 600; font-size: .92rem; }
-        .tabs button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
+        .tabs button[aria-pressed="true"] { background: var(--grad); border-color: transparent; color: var(--on-grad); }
         .analysis { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px; }
         .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 24px; padding: clamp(20px, 3vw, 34px); min-width: 0; }
         .panel > p { color: var(--ink-2); font-size: .92rem; margin-top: 4px; }
         .total { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px; margin: 22px 0 8px; font-family: var(--display); font-stretch: 80%; font-variant-numeric: tabular-nums; line-height: 1; }
         .total span { font-size: clamp(3rem, 7vw, 5.6rem); font-weight: 750; letter-spacing: -.04em; }
         .total .from { color: var(--ink-3); text-decoration: line-through; text-decoration-thickness: 3px; }
-        .total .to { color: var(--teal-ink); }
+        .total .to { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
         .task { padding-block: 16px; border-top: 1px solid var(--line); }
         .task h4 { font-size: .96rem; font-weight: 650; margin-bottom: 8px; }
         .hours { display: grid; grid-template-columns: 1fr 52px; align-items: center; gap: 10px; margin-top: 5px; font-size: .84rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
@@ -244,7 +274,7 @@
         #line-chart svg { width: 100%; height: 100%; overflow: visible; }
         #line-chart text { fill: var(--ink-3); font: 500 11px var(--body); }
         #line-chart .grid { stroke: var(--line); }
-        #line-chart .curve { fill: none; stroke: var(--teal); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 1; animation: draw 1.4s ease both; }
+        #line-chart .curve { fill: none; stroke: url(#stroke); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 1; animation: draw 1.4s ease both; }
         @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
         #line-chart .pt circle { fill: var(--panel); stroke: var(--teal); stroke-width: 2.5; }
         #line-chart .pt text { fill: var(--ink); font-size: 13px; font-weight: 700; opacity: 0; }
@@ -253,7 +283,7 @@
 
         /* Solutions: stacking sheets */
         .stack { display: grid; gap: 28px; }
-        .sheet { position: sticky; top: calc(92px + var(--i) * 18px); display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(24px, 5vw, 72px); align-items: center; min-height: 430px; padding: clamp(26px, 4.5vw, 60px); border-radius: 30px; border: 1px solid color-mix(in srgb, var(--c) 45%, var(--line)); background: radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--c) 20%, var(--panel)), var(--panel) 62%); box-shadow: 0 -18px 50px -30px rgba(0,0,0,.65); }
+        .sheet { position: sticky; top: calc(92px + var(--i) * 18px); display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(24px, 5vw, 72px); align-items: center; min-height: 430px; padding: clamp(26px, 4.5vw, 60px); border-radius: 30px; border: 1px solid color-mix(in srgb, var(--c) 80%, var(--line)); background: radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--c) 46%, var(--panel)), var(--panel) 68%); box-shadow: 0 -18px 50px -30px rgba(0,0,0,.65); }
         .sheet h3 { font-size: clamp(1.7rem, 3.2vw, 2.7rem); font-stretch: 85%; margin-bottom: 18px; }
         .sheet p { color: var(--ink-2); max-width: 56ch; }
         .sheet ul { margin-top: 22px; display: grid; gap: 10px; }
@@ -283,11 +313,13 @@
         .privacy span span { color: var(--ink-2); font-size: .93rem; }
         .steps { position: relative; counter-reset: s; }
         .steps::before, .steps::after { content: ''; position: absolute; left: 31px; top: 0; bottom: 0; width: 2px; background: var(--line); }
-        .steps::after { background: var(--teal); transform-origin: top; transform: scaleY(var(--p, 0)); }
+        .steps::after { background: linear-gradient(var(--blue), var(--pink), var(--teal)); transform-origin: top; transform: scaleY(var(--p, 0)); }
         .steps li { counter-increment: s; position: relative; z-index: 1; padding: 0 0 72px 100px; min-height: 190px; }
         .steps li:last-child { padding-bottom: 0; }
         .steps li::before { content: counter(s); position: absolute; left: 0; top: -4px; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; font: 700 1.6rem var(--display); background: var(--bg); border: 2px solid var(--line-2); transition: background-color .35s, border-color .35s, color .35s; }
-        .steps li.on::before { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
+        .steps li:nth-child(1) { --s: var(--blue); } .steps li:nth-child(2) { --s: var(--pink); } .steps li:nth-child(3) { --s: var(--teal); }
+        .steps li::before { border-color: var(--s); }
+        .steps li.on::before { background: var(--s); color: var(--bg); box-shadow: 0 0 30px -4px var(--s); }
         .steps h3 { font-size: clamp(1.4rem, 2.4vw, 2rem); margin-bottom: 12px; }
         .steps p { color: var(--ink-2); max-width: 56ch; }
 
@@ -299,20 +331,20 @@
         summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 22px; padding: 26px 0; font: 600 clamp(1.05rem, 1.8vw, 1.35rem)/1.35 var(--display); }
         summary::-webkit-details-marker { display: none; }
         summary .icon { width: 38px; height: 38px; padding: 9px; border: 1px solid var(--line-2); border-radius: 50%; flex: none; transition: transform .25s, background-color .25s; }
-        details[open] summary .icon { transform: rotate(45deg); background: var(--teal); color: var(--on-teal); border-color: var(--teal); }
+        details[open] summary .icon { transform: rotate(45deg); background: var(--grad); color: var(--on-grad); border-color: transparent; }
         details p { color: var(--ink-2); padding-bottom: 28px; max-width: 64ch; }
 
         /* Contact */
-        .contact { background: #17e0c4; color: #002b25; border-radius: 36px; padding: clamp(32px, 7vw, 92px) clamp(22px, 6vw, 80px); position: relative; overflow: hidden; }
+        .contact { background: var(--contact-grad); color: #08042a; border-radius: 36px; padding: clamp(32px, 7vw, 92px) clamp(22px, 6vw, 80px); position: relative; overflow: hidden; }
         .contact h2 { font-size: clamp(2.3rem, 6.4vw, 5.6rem); max-width: 15ch; }
         .contact p { max-width: 58ch; margin-top: 24px; font-size: 1.08rem; font-weight: 500; }
-        .mail { display: block; margin-top: 44px; font: 700 clamp(1.15rem, 4.6vw, 3.4rem)/1.2 var(--display); letter-spacing: -.025em; font-stretch: 80%; overflow-wrap: anywhere; border-bottom: 3px solid rgba(0,43,37,.35); padding-bottom: 12px; transition: border-color .2s; }
-        .mail:hover { border-color: #002b25; }
+        .mail { display: block; margin-top: 44px; font: 700 clamp(1.15rem, 4.6vw, 3.4rem)/1.2 var(--display); letter-spacing: -.025em; font-stretch: 80%; overflow-wrap: anywhere; border-bottom: 3px solid rgba(8,4,42,.35); padding-bottom: 12px; transition: border-color .2s; }
+        .mail:hover { border-color: #08042a; }
         .contact .actions { animation: none; margin-top: 26px; }
-        .contact .btn-primary { background: #002b25; color: #eafffb; }
-        .contact .btn-ghost { border-color: #002b25; background: transparent; }
-        .contact .btn-ghost:hover { background: rgba(0,43,37,.1); }
-        .contact :focus-visible { outline-color: #002b25; }
+        .contact .btn-primary { background: #08042a; color: #eafffb; }
+        .contact .btn-ghost { border-color: #08042a; background: transparent; }
+        .contact .btn-ghost:hover { background: rgba(8,4,42,.1); }
+        .contact :focus-visible { outline-color: #08042a; }
         .contact .small { font-size: .9rem; margin-top: 28px; }
 
         footer { border-top: 1px solid var(--line); padding-block: 34px 110px; font-size: .88rem; color: var(--ink-3); }
@@ -330,15 +362,15 @@
             #mobile-menu-btn { display: grid; }
             .hero-grid { grid-template-columns: 1fr; min-height: 0; padding-block: 48px 40px; }
             .stage { height: 380px; }
-            .desk { grid-template-columns: 1fr 1.4fr; }
-            .desk .pane:last-child { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--line); }
+            .demo-grid { grid-template-columns: 1fr; }
+            .chat { width: 100%; max-width: 520px; justify-self: center; }
             .analysis, .approach, .faq { grid-template-columns: 1fr; }
             .faq .head { margin-bottom: 0; }
             .approach .head { position: static; }
         }
         @media (max-width: 720px) {
-            .desk, .sheet, .facts { grid-template-columns: 1fr; }
-            .pane + .pane { border-left: 0; border-top: 1px solid var(--line); }
+            .sheet, .facts, .roles { grid-template-columns: 1fr; }
+            .chat iframe { height: min(600px, 76svh); }
             .sheet { position: static; }
             .art { justify-self: center; max-width: 340px; }
             .stage { height: 340px; }
@@ -363,6 +395,33 @@
             #crobot-fab-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
             #crobot-call-fab.away { visibility: hidden; }
         }
+
+        .sw { width: 30px; height: 30px; padding: 0; border-radius: 50%; display: grid; place-items: center; min-width: 0 !important; }
+        .sw i { width: 16px; height: 16px; border-radius: 50%; background: var(--sw); box-shadow: inset 0 0 0 1px rgba(255,255,255,.28); }
+        .seg .sw[aria-pressed="true"] { background: transparent; box-shadow: 0 0 0 2px var(--ink); }
+        .menu-themes { display: none; margin-top: 16px; }
+        .brand span span { font-size: .78em; }
+        .section.glow-amber::before, .section.glow-teal::before, .section.glow-pink::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+        .section.glow-amber::before { background: radial-gradient(40% 50% at 90% 20%, color-mix(in srgb, var(--amber) 22%, transparent), transparent 72%); }
+        .section.glow-teal::before { background: radial-gradient(40% 50% at 8% 50%, color-mix(in srgb, var(--teal) 20%, transparent), transparent 72%); }
+        .section.glow-pink::before { background: radial-gradient(44% 56% at 85% 60%, color-mix(in srgb, var(--pink) 26%, transparent), transparent 72%); }
+        .section { isolation: isolate; }
+        .buy-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: clamp(32px, 6vw, 90px); align-items: start; }
+        .buy .head { margin-bottom: 0; }
+        .incl { display: grid; gap: 12px; margin-top: 8px; }
+        .incl li { display: flex; gap: 12px; align-items: flex-start; font-weight: 550; }
+        .incl .icon { color: var(--teal-ink); margin-top: 4px; flex: none; }
+        .buy-card { padding: 3px; border-radius: 30px; background: var(--grad); box-shadow: 0 34px 100px -34px var(--blue); }
+        .buy-in { border-radius: 27px; background: var(--panel); padding: clamp(22px, 4vw, 38px); }
+        .buy-card h3 { font-size: 1.7rem; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; width: max-content; max-width: 100%; }
+        .prices { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-block: 22px; }
+        .prices div { padding: 18px; border-radius: 18px; background: var(--panel-2); border: 1px solid var(--line-2); display: grid; gap: 4px; }
+        .prices b { white-space: nowrap; font: 750 clamp(1.4rem, 4vw, 2.4rem)/1.05 var(--display); font-stretch: 82%; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+        .prices span { font-size: .85rem; color: var(--ink-2); }
+        .buy-card .btn { width: 100%; }
+        .buy-note { margin-top: 14px; font-size: .84rem; color: var(--ink-3); }
+        @media (max-width: 1040px) { .buy-grid { grid-template-columns: 1fr; } .buy-card { max-width: 560px; } }
+        @media (max-width: 560px) { .themes:not(.menu-themes) { display: none; } .menu-themes { display: inline-flex; } .brand span span { display: none; } }
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
             *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -372,38 +431,31 @@
 <body>
     <header>
         <div class="wrap bar">
-            <a href="#" class="brand" aria-label="CrobotLabs početna stranica">
+            <a href="#" class="brand" aria-label="AVA by CrobotLabs">
                 <i aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg></i>
-                <span>Crobot<span>Labs</span></span>
+                <span>AVA<span> by CrobotLabs</span></span>
             </a>
-            <nav id="desktop-nav" aria-label="Glavna navigacija">
-                <a href="#analiza" data-i18n="nav_analysis">Usporedba vremena</a>
-                <a href="#podrucja" data-i18n="nav_solutions">Rješenja</a>
-                <a href="#pristup" data-i18n="nav_approach">Način rada</a>
-                <a href="https://crobotsystems.github.io/home/avademo.html" target="_blank" rel="noopener noreferrer" data-i18n="nav_demo">Demo</a>
-                <a href="#pitanja" data-i18n="nav_faq">Česta pitanja</a>
-                <a href="#kontakt" data-i18n="nav_contact">Kontakt</a>
-            </nav>
+            <nav id="desktop-nav" aria-label="Glavna navigacija"><a href="#demo" data-i18n="nav_demo">Demo</a>
+<a href="#podrucja" data-i18n="nav_solutions">Mogućnosti</a>
+<a href="#analiza" data-i18n="nav_analysis">Uštede</a>
+<a href="#kupnja" data-i18n="nav_price">Cijena</a>
+<a href="#pitanja" data-i18n="nav_faq">Česta pitanja</a>
+<a href="#kontakt" data-i18n="nav_contact">Kontakt</a></nav>
             <div class="controls">
                 <div class="seg" role="group" aria-label="Odabir jezika / Language selector">
                     <button type="button" data-lang-choice="hr" title="Hrvatski" aria-pressed="true">HR</button>
                     <button type="button" data-lang-choice="en" title="English" aria-pressed="false">EN</button>
                 </div>
-                <div class="seg" role="group" aria-label="Odabir teme prikaza">
-                    <button type="button" data-theme-choice="light" title="Light theme" aria-label="Light theme"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-                    <button type="button" data-theme-choice="dark" title="Dark theme" aria-label="Dark theme"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg></button>
-                </div>
+                <div class="seg themes" role="group" aria-label="Theme"><button type="button" class="sw" data-theme-choice="dark" title="Aurora" aria-label="Aurora" aria-pressed="false"><i></i></button><button type="button" class="sw" data-theme-choice="light" title="Light" aria-label="Light" aria-pressed="false"><i></i></button><button type="button" class="sw" data-theme-choice="sunset" title="Sunset" aria-label="Sunset" aria-pressed="false"><i></i></button><button type="button" class="sw" data-theme-choice="ocean" title="Ocean" aria-label="Ocean" aria-pressed="false"><i></i></button></div>
                 <button type="button" id="mobile-menu-btn" aria-label="Otvori navigacijski izbornik" aria-expanded="false" aria-controls="mobile-menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
             </div>
         </div>
-        <nav id="mobile-menu" aria-label="Mobilna navigacija">
-            <a href="#analiza" data-i18n="nav_analysis">Usporedba vremena</a>
-            <a href="#podrucja" data-i18n="nav_solutions">Rješenja</a>
-            <a href="#pristup" data-i18n="nav_approach">Način rada</a>
-            <a href="https://crobotsystems.github.io/home/avademo.html" target="_blank" rel="noopener noreferrer" data-i18n="nav_demo">Demo</a>
-            <a href="#pitanja" data-i18n="nav_faq">Česta pitanja</a>
-            <a href="#kontakt" data-i18n="nav_contact_email">Kontakt putem e-pošte</a>
-        </nav>
+        <nav id="mobile-menu" aria-label="Mobilna navigacija"><a href="#demo" data-i18n="nav_demo">Demo</a>
+<a href="#podrucja" data-i18n="nav_solutions">Mogućnosti</a>
+<a href="#analiza" data-i18n="nav_analysis">Uštede</a>
+<a href="#kupnja" data-i18n="nav_price">Cijena</a>
+<a href="#pitanja" data-i18n="nav_faq">Česta pitanja</a>
+<a href="#kontakt" data-i18n="nav_contact">Kontakt</a><div class="seg themes menu-themes" role="group" aria-label="Theme"><button type="button" class="sw" data-theme-choice="dark" title="Aurora" aria-label="Aurora" aria-pressed="false"><i></i></button><button type="button" class="sw" data-theme-choice="light" title="Light" aria-label="Light" aria-pressed="false"><i></i></button><button type="button" class="sw" data-theme-choice="sunset" title="Sunset" aria-label="Sunset" aria-pressed="false"><i></i></button><button type="button" class="sw" data-theme-choice="ocean" title="Ocean" aria-label="Ocean" aria-pressed="false"><i></i></button></div></nav>
     </header>
 
     <main>
@@ -411,66 +463,76 @@
             <canvas id="field" aria-hidden="true"></canvas>
             <div class="wrap hero-grid">
                 <div>
-                    <h1 id="hero-heading" data-i18n="hero_title">Uredna komunikacija i dogovaranje termina bez ručnog prepisivanja.</h1>
-                    <p class="lead" data-i18n="hero_subtitle">CrobotLabs izrađuje diskretne AI asistente koji razvrstavaju pristiglu e-poštu, pripremaju točne odgovore na korisničke upite i usklađuju sastanke s vašim kalendarom — uz potpuni ljudski nadzor.</p>
+                    <h1 id="hero-heading" data-i18n="hero_title">AVA zakazuje termine umjesto vas.</h1>
+                    <p class="lead" data-i18n="hero_subtitle">AVA je virtualni asistent za termine. Klijenti rezerviraju, mijenjaju i otkazuju kroz chat, a termini se sami upisuju u vaš Google Kalendar. Vi rasporedom upravljate razgovorom.</p>
                     <div class="actions">
-                        <button type="button" class="btn btn-primary" id="open-call-from-hero" data-i18n="hero_cta_primary">Zakažite poziv s Crobot timom</button>
+                        <button type="button" class="btn btn-primary" id="open-call-from-hero" data-i18n="hero_cta_primary">Nabavite AVA-u</button>
                         <a class="btn btn-ghost" href="https://crobotsystems.github.io/home/avademo.html" target="_blank" rel="noopener noreferrer" data-i18n="hero_cta_secondary">ISPROBAJ DEMO</a>
                     </div>
                 </div>
                 <div class="stage" id="stage">
-                    <button type="button" class="btn btn-ghost btn-sm" id="scatter" aria-pressed="false" data-i18n="scatter">Raspršite poruke</button>
+                    <button type="button" class="btn btn-ghost btn-sm" id="scatter" aria-pressed="false" data-i18n="scatter">Raspršite termine</button>
                 </div>
                 <dl class="facts">
-                    <div style="--c: var(--blue)"><dt data-i18n="hero_k1_label">Korisnički upiti</dt><dd data-i18n="hero_k1_val">Nacrt odgovora spreman za pregled</dd></div>
-                    <div style="--c: var(--teal)"><dt data-i18n="hero_k2_label">Termini</dt><dd data-i18n="hero_k2_val">Izravan upis u Google / Outlook</dd></div>
-                    <div style="--c: var(--amber)"><dt data-i18n="hero_k3_label">E-pošta</dt><dd data-i18n="hero_k3_val">Automatsko označavanje i sažeci</dd></div>
+                    <div style="--c: var(--blue)"><dt data-i18n="hero_k1_label">Klijenti</dt><dd data-i18n="hero_k1_val">Rezervacija, izmjena i otkazivanje kroz chat</dd></div>
+                    <div style="--c: var(--teal)"><dt data-i18n="hero_k2_label">Termini</dt><dd data-i18n="hero_k2_val">Automatski upis u Google Kalendar</dd></div>
+                    <div style="--c: var(--amber)"><dt data-i18n="hero_k3_label">Obavijesti</dt><dd data-i18n="hero_k3_val">E-mail objema stranama</dd></div>
                 </dl>
             </div>
         </section>
 
-        <section class="section" aria-labelledby="desk-heading">
-            <div class="wrap">
-                <div class="head">
-                    <h2 id="desk-heading" data-i18n="desk_title">AVA priprema. Vi odlučujete.</h2>
-                    <p class="lead" data-i18n="desk_lead">AVA AI Asistent priprema nacrt. Odaberite poruku, pregledajte odgovor i odobrite ga. Tek tada odgovor odlazi, a potvrđeni termin ulazi u kalendar.</p>
+        <section id="demo" class="section demo" aria-labelledby="demo-heading">
+            <div class="wrap demo-grid">
+                <div>
+                    <div class="head">
+                        <h2 id="demo-heading" data-i18n="demo_title">Isprobajte AVA-u uživo</h2>
+                        <p class="lead" data-i18n="demo_lead">AVA AI Asistent dogovara termine kroz razgovor i sprema ih u Google Kalendar. U ovom primjeru radi za frizerski salon Lana.</p>
+                    </div>
+                    <div class="roles">
+                        <div class="role" style="--c: var(--blue)">
+                            <h3 data-i18n="client_title">Za klijente</h3>
+                            <ul><li data-i18n="client_1">Rezervacija termina kroz chat</li><li data-i18n="client_2">Promjena ili otkazivanje u istom razgovoru</li><li data-i18n="client_3">Obavijest e-mailom</li></ul>
+                        </div>
+                        <div class="role" style="--c: var(--pink)">
+                            <h3 data-i18n="owner_title">Za vlasnike</h3>
+                            <ul><li data-i18n="owner_1">Brz pregled rasporeda</li><li data-i18n="owner_2">Upravljanje terminima kroz chat</li><li data-i18n="owner_3">Obavijest e-mailom o promjenama</li></ul>
+                        </div>
+                    </div>
+                    <div class="try">
+                        <p data-i18n="try_title">Ne znate što napisati? Kopirajte primjer:</p>
+                        <div class="prompts">
+                            <button type="button" data-prompt="Imate li slobodan termin u četvrtak poslijepodne?" data-i18n="prompt_1">Imate li slobodan termin u četvrtak poslijepodne?</button>
+                            <button type="button" data-prompt="Želim pomaknuti svoj termin na petak." data-i18n="prompt_2">Želim pomaknuti svoj termin na petak.</button>
+                            <button type="button" data-prompt="Želim otkazati svoj termin." data-i18n="prompt_3">Želim otkazati svoj termin.</button>
+                        </div>
+                        <small id="prompt-status" aria-live="polite"></small>
+                    </div>
                 </div>
-                <div class="desk">
-                    <div class="pane">
-                        <p class="pane-title" data-i18n="desk_inbox">Pristigle poruke</p>
-                        <div id="desk-list"></div>
-                    </div>
-                    <div class="pane">
-                        <p class="pane-title" id="desk-from"></p>
-                        <div class="quote" id="desk-quote"></div>
-                        <div class="reply" id="desk-box">
-                            <p class="status" id="desk-status" aria-live="polite"></p>
-                            <p id="desk-reply"></p>
-                        </div>
-                        <div class="desk-actions">
-                            <button type="button" class="btn btn-ghost btn-sm" id="desk-reset" data-i18n="desk_reset">Ponovi primjer</button>
-                            <button type="button" class="btn btn-primary btn-sm" id="desk-approve"></button>
+                <div>
+                    <div class="chat">
+                        <div class="chat-in">
+                            <div class="chat-bar">
+                                <div><strong>AVA AI Asistent</strong><span data-i18n="chat_sub">Frizerski salon Lana, rezervacije</span></div>
+                                <a class="btn btn-ghost btn-sm" href="https://script.google.com/macros/s/AKfycbwKVWrEN-PmOxlKOvRp4t6xapziUjEHX_C9eC4_oT_Bi6V9opCuj39bFbJf8iDawDnf/exec" target="_blank" rel="noopener noreferrer" data-i18n="chat_open">Otvori zasebno</a>
+                            </div>
+                            <iframe src="https://script.google.com/macros/s/AKfycbwKVWrEN-PmOxlKOvRp4t6xapziUjEHX_C9eC4_oT_Bi6V9opCuj39bFbJf8iDawDnf/exec" title="AVA AI Asistent, frizerski salon Lana" allow="microphone; clipboard-read; clipboard-write" loading="lazy"></iframe>
                         </div>
                     </div>
-                    <div class="pane">
-                        <p class="pane-title" data-i18n="desk_calendar">Kalendar, četvrtak</p>
-                        <div class="week" id="desk-week"></div>
-                        <p class="note" data-i18n="desk_note">Simulacija s izmišljenim podacima.</p>
-                    </div>
+                    <p class="demo-note" data-i18n="demo_note">Ovo je živi demo povezan sa stvarnim asistentom. Nemojte unositi osjetljive podatke.</p>
                 </div>
             </div>
         </section>
 
-        <section id="analiza" class="section" aria-labelledby="analiza-heading">
+        <section id="analiza" class="section glow-amber" aria-labelledby="analiza-heading">
             <div class="wrap">
                 <div class="head">
-                    <h2 id="analiza-heading" data-i18n="analysis_title">Gdje odlaze sati u svakodnevnoj komunikaciji</h2>
-                    <p class="lead" data-i18n="analysis_subtitle">Velik dio radnog tjedna troši se na ponavljajuća pitanja, provjeru slobodnih termina i razvrstavanje sandučića. Odaberite proces za prikaz realistične promjene strukture rada.</p>
+                    <h2 id="analiza-heading" data-i18n="analysis_title">Koliko sati odlazi na dogovaranje termina</h2>
+                    <p class="lead" data-i18n="analysis_subtitle">Telefoni, poruke i podsjetnici oduzimaju radni tjedan. Odaberite djelatnost za okvirni prikaz razlike.</p>
                 </div>
                 <div class="tabs" role="group" aria-label="Odabir poslovnog procesa za grafikon">
-                    <button type="button" data-scenario="upiti" data-i18n="sc_inquiries" aria-pressed="true">Korisnički upiti</button>
-                    <button type="button" data-scenario="termini" data-i18n="sc_scheduling" aria-pressed="false">Dogovaranje termina</button>
-                    <button type="button" data-scenario="email" data-i18n="sc_email" aria-pressed="false">E-mail trijaža i praćenje</button>
+                    <button type="button" data-scenario="upiti" data-i18n="sc_inquiries" aria-pressed="true">Saloni</button>
+                    <button type="button" data-scenario="termini" data-i18n="sc_scheduling" aria-pressed="false">Ordinacije i studiji</button>
+                    <button type="button" data-scenario="email" data-i18n="sc_email" aria-pressed="false">Servisi i obrt</button>
                 </div>
                 <div class="analysis">
                     <article class="panel">
@@ -479,17 +541,17 @@
                         <div class="total" aria-live="polite"><span class="from" id="total-manual"></span><span class="to" id="total-ai"></span></div>
                         <div class="legend">
                             <span style="--c: var(--ink-3)" data-i18n="legend_manual">Ručni rad</span>
-                            <span style="--c: var(--teal)" data-i18n="legend_ai">Uz AI podršku</span>
+                            <span style="--c: var(--teal)" data-i18n="legend_ai">Uz AVA-u</span>
                             <span class="plain" data-i18n="legend_cell">1 polje = pola sata</span>
                         </div>
                         <div id="tasks" style="margin-top: 18px"></div>
-                        <div class="foot"><span data-i18n="bar_footnote">* Okvirni prikaz temeljen na tipičnim uredskim tokovima.</span><span data-i18n="bar_unit">Jedinica: sati / tjedno</span></div>
+                        <div class="foot"><span data-i18n="bar_footnote">* Okvirni prikaz, ne jamstvo rezultata.</span><span data-i18n="bar_unit">Jedinica: sati / tjedno</span></div>
                     </article>
                     <article class="panel">
                         <h3 data-i18n="line_title">Postupno uhodavanje kroz 8 dana</h3>
-                        <p data-i18n="line_subtitle">Potreba za ručnom doradom nacrta</p>
+                        <p data-i18n="line_subtitle">Potreba za ručnim ispravcima</p>
                         <div id="line-chart"></div>
-                        <div class="foot" data-i18n="line_note">U prvim danima sustav radi isključivo u načinu pripreme nacrta (draft). Tek kada tim potvrdi točnost pravila, rutinski koraci se automatiziraju.</div>
+                        <div class="foot" data-i18n="line_note">U prvim danima prilagođavamo usluge, trajanja i pauze prema stvarnim razgovorima. Što je asistent bolje podešen, to je manje ručnih ispravaka.</div>
                     </article>
                 </div>
             </div>
@@ -498,19 +560,19 @@
         <section id="podrucja" class="section" aria-labelledby="podrucja-heading">
             <div class="wrap">
                 <div class="head">
-                    <h2 id="podrucja-heading" data-i18n="solutions_title">Tri stupa svakodnevne automatizacije</h2>
-                    <p class="lead" data-i18n="solutions_subtitle">Spajamo se na vaše postojeće kanale komunikacije bez potrebe za mijenjanjem alata na koje ste navikli.</p>
+                    <h2 id="podrucja-heading" data-i18n="solutions_title">Što AVA radi za vas</h2>
+                    <p class="lead" data-i18n="solutions_subtitle">Jedan asistent, tri posla: rezervacije, raspored i obavijesti.</p>
                 </div>
                 <div class="stack">
                     <article class="sheet" style="--i:0; --c: var(--blue)">
                         <div>
-                            <h3 data-i18n="sol1_title">Automatizacija korisničkih upita</h3>
-                            <p data-i18n="sol1_desc">Sustav prepoznaje namjeru upita (cijene, dostupnost, uvjeti suradnje), pronalazi točan podatak u vašim cjenicima ili uputama i priprema jasan odgovor.</p>
+                            <h3 data-i18n="sol1_title">Rezervacije kroz razgovor</h3>
+                            <p data-i18n="sol1_desc">Klijent napiše kada mu odgovara, a AVA dogovara termin u chatu. Bez poziva i čekanja.</p>
                             <ul>
-                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol1_b1">Odgovori temeljeni isključivo na vašim podacima</span></li>
-                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol1_b2">Prosljeđivanje složenih upita odgovornoj osobi</span></li>
+                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol1_b1">Dostupna 24/7</span></li>
+                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol1_b2">Termin se odmah sprema u Google Kalendar</span></li>
                             </ul>
-                            <div class="meta"><span data-i18n="sol1_f1">Web, e-mail, chat</span><span data-i18n="sol1_f2">24/7 prijem</span></div>
+                            <div class="meta"><span data-i18n="sol1_f1">Chat</span><span data-i18n="sol1_f2">24/7</span></div>
                         </div>
                         <div class="art" aria-hidden="true">
                             <div class="bubble"><b style="--w:90%"></b><b style="--w:60%"></b></div>
@@ -520,13 +582,13 @@
                     </article>
                     <article class="sheet" style="--i:1; --c: var(--teal)">
                         <div>
-                            <h3 data-i18n="sol2_title">Dogovaranje i usklađivanje termina</h3>
-                            <p data-i18n="sol2_desc">Uklanja višestruku razmjenu poruka oko slobodnih sati. Asistent provjerava zauzetost kalendara, predlaže slobodne termine i automatski bilježi potvrđeni sastanak.</p>
+                            <h3 data-i18n="sol2_title">Raspored pod vašom kontrolom</h3>
+                            <p data-i18n="sol2_desc">Vlasnici kroz chat pregledavaju raspored te mijenjaju ili otkazuju termine, kao da imaju osobnog asistenta.</p>
                             <ul>
-                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol2_b1">Poštivanje radnog vremena i pauza između sastanaka</span></li>
-                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol2_b2">Automatsko slanje podsjetnika i izmjena termina</span></li>
+                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol2_b1">Brz pregled rasporeda</span></li>
+                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol2_b2">Promjena i otkazivanje kroz razgovor</span></li>
                             </ul>
-                            <div class="meta"><span data-i18n="sol2_f1">Google Calendar, Outlook</span><span data-i18n="sol2_f2">Bez preklapanja</span></div>
+                            <div class="meta"><span data-i18n="sol2_f1">Google Kalendar</span><span data-i18n="sol2_f2">Samo slobodni termini</span></div>
                         </div>
                         <div class="art" aria-hidden="true">
                             <div class="cal"><i class="f"></i><i></i><i class="f"></i><i></i><i></i><i></i><i class="f"></i><i></i><i></i><i class="f"></i><i class="f"></i><i></i><i class="n"></i><i class="f"></i><i></i><i></i><i></i><i class="f"></i><i></i><i class="f"></i><i></i><i class="f"></i><i></i><i class="f"></i><i></i></div>
@@ -534,13 +596,13 @@
                     </article>
                     <article class="sheet" style="--i:2; --c: var(--amber)">
                         <div>
-                            <h3 data-i18n="sol3_title">E-mail automatizacija i trijaža</h3>
-                            <p data-i18n="sol3_desc">Pristigle poruke automatski se razvrstavaju po hitnosti i temi, sažimaju se ključni podaci pošiljatelja, a u sandučiću vas čeka pripremljen nacrt odgovora.</p>
+                            <h3 data-i18n="sol3_title">Obavijesti objema stranama</h3>
+                            <p data-i18n="sol3_desc">Svaka rezervacija, promjena ili otkazivanje javlja se e-mailom i klijentu i vlasniku.</p>
                             <ul>
-                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol3_b1">Razvrstavanje upita, ponuda, računa i reklamacija</span></li>
-                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol3_b2">Podsjetnik za poruke na koje nije odgovoreno</span></li>
+                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol3_b1">Potvrda nakon rezervacije</span></li>
+                                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="sol3_b2">Obavijest kod izmjena i otkazivanja</span></li>
                             </ul>
-                            <div class="meta"><span data-i18n="sol3_f1">Gmail, Microsoft 365</span><span data-i18n="sol3_f2">Draft način rada</span></div>
+                            <div class="meta"><span data-i18n="sol3_f1">E-mail</span><span data-i18n="sol3_f2">Automatski</span></div>
                         </div>
                         <div class="art" aria-hidden="true">
                             <div class="row" style="--dot: var(--amber)"><div><b style="--w:80%"></b></div><em></em></div>
@@ -553,34 +615,59 @@
             </div>
         </section>
 
-        <section id="pristup" class="section" aria-labelledby="pristup-heading">
+        <section id="pristup" class="section glow-teal" aria-labelledby="pristup-heading">
             <div class="wrap approach">
                 <div class="head">
-                    <h2 id="pristup-heading" data-i18n="approach_title">Postupno i sigurno uvođenje</h2>
-                    <p class="lead" data-i18n="approach_subtitle">Svaka tvrtka ima vlastiti ton komunikacije i pravila zakazivanja. Zato ne koristimo generičke predloške, već prilagođavamo tokove vašem stvarnom načinu rada.</p>
+                    <h2 id="pristup-heading" data-i18n="approach_title">Od narudžbe do prvog termina</h2>
+                    <p class="lead" data-i18n="approach_subtitle">Svako poslovanje ima svoje usluge, radno vrijeme i pravila zakazivanja. AVA se podešava prema vašima.</p>
                     <div class="privacy">
                         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 7.7-8 9-4.8-1.3-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
-                        <span><strong data-i18n="privacy_title">Zaštita poslovne korespondencije</strong><span data-i18n="privacy_desc">Pristup sandučićima i kalendarima odvija se putem službenih sigurnosnih protokola, a vaši e-mailovi se ne koriste za treniranje javnih modela.</span></span>
+                        <span><strong data-i18n="privacy_title">Obavijesti na e-mail</strong><span data-i18n="privacy_desc">Svaka rezervacija, promjena ili otkazivanje javlja se e-mailom i klijentu i vama.</span></span>
                     </div>
                 </div>
                 <ol class="steps" id="steps">
-                    <li><h3 data-i18n="step1_title">Analiza najčešćih upita i kalendara</h3><p data-i18n="step1_desc">Pregledavamo tipične poruke koje svakodnevno primate i definiramo jasna pravila kada sustav priprema odgovor, a kada odmah obavještava djelatnika.</p></li>
-                    <li><h3 data-i18n="step2_title">Probni rad u obliku nacrta</h3><p data-i18n="step2_desc">Sustav prvo kreira nacrte odgovora i prijedloge termina koje vaš tim pregledava jednim klikom prije slanja klijentu.</p></li>
-                    <li><h3 data-i18n="step3_title">Povezivanje s CRM-om i primopredaja</h3><p data-i18n="step3_desc">Dogovoreni termini i sažeci razgovora automatski se zapisuju u vašu evidenciju kontakata, uz kratku obuku za vaš tim.</p></li>
+                    <li><h3 data-i18n="step1_title">Povezujemo Google Kalendar</h3><p data-i18n="step1_desc">Instalacija obuhvaća spajanje asistenta s vašim Google Kalendarom i e-mailom za obavijesti.</p></li>
+                    <li><h3 data-i18n="step2_title">Podešavamo AVA-u prema vama</h3><p data-i18n="step2_desc">Unosimo vaše usluge, radno vrijeme i pravila zakazivanja da asistent razgovara kao vaš salon ili usluga.</p></li>
+                    <li><h3 data-i18n="step3_title">Pokrećemo i vi upravljate chatom</h3><p data-i18n="step3_desc">Klijenti rezerviraju kroz chat, a vi raspored pregledavate i mijenjate razgovorom.</p></li>
                 </ol>
             </div>
         </section>
 
-        <section id="pitanja" class="section" aria-labelledby="faq-heading">
+        <section id="kupnja" class="section buy" aria-labelledby="buy-heading">
+            <div class="wrap buy-grid">
+                <div class="head">
+                    <h2 id="buy-heading" data-i18n="buy_title">Nabavite AVA-u</h2>
+                    <p class="lead" data-i18n="buy_lead">Jednokratna instalacija i mjesečna pretplata.</p>
+                    <ul class="incl">
+                        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="buy_i1">Chat asistent za klijente i vlasnike</span></li>
+                        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="buy_i2">Spremanje termina u Google Kalendar</span></li>
+                        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="buy_i3">E-mail obavijesti objema stranama</span></li>
+                        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-i18n="buy_i4">Instalacija i podešavanje</span></li>
+                    </ul>
+                </div>
+                <div class="buy-card"><div class="buy-in">
+                    <h3 data-i18n="buy_name">Get AVA</h3>
+                    <div class="prices">
+                        <div><b data-i18n="buy_p1">147,50 €</b><span data-i18n="buy_l1">jednokratna instalacija</span></div>
+                        <div><b data-i18n="buy_p2">10 €</b><span data-i18n="buy_l2">mjesečna pretplata</span></div>
+                    </div>
+                    <button type="button" class="btn btn-primary" id="buy-btn" data-i18n="buy_btn">Naruči AVA-u</button>
+                    <p class="buy-note" data-i18n="buy_note">Cijena instalacije uključuje porez.</p>
+                </div></div>
+            </div>
+        </section>
+
+        <section id="pitanja" class="section glow-pink" aria-labelledby="faq-heading">
             <div class="wrap faq">
                 <div class="head">
-                    <h2 id="faq-heading" data-i18n="faq_title">Česta pitanja o implementaciji</h2>
-                    <p class="lead" data-i18n="faq_subtitle">Kratki odgovori na najčešća tehnička i operativna pitanja prije početka suradnje.</p>
+                    <h2 id="faq-heading" data-i18n="faq_title">Česta pitanja o AVA-i</h2>
+                    <p class="lead" data-i18n="faq_subtitle">Kratki odgovori prije nego što počnemo.</p>
                 </div>
                 <div>
-                    <details open><summary><span data-i18n="faq1_q">Šalje li AI sustav odgovore klijentima potpuno samostalno bez provjere?</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p data-i18n="faq1_a">Ne nužno. Sustav u početnoj fazi radi u načinu pripreme nacrta (draft) u vašem e-mail sandučiću, gdje djelatnik jednim klikom pregledava i šalje odgovor. Tek kada se uvjerite u točnost pravila, rutinski upiti i potvrde termina mogu se slati automatski.</p></details>
-                    <details><summary><span data-i18n="faq2_q">S kojim kalendarima i e-mail sustavima se CrobotLabs rješenja povezuju?</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p data-i18n="faq2_a">Rješenja se izravno povezuju s najčešćim poslovnim alatima uključujući Google Workspace (Gmail, Google Calendar) i Microsoft 365 (Outlook), kao i s web obrascima na vašoj stranici te postojećim CRM sustavima.</p></details>
-                    <details><summary><span data-i18n="faq3_q">Jesu li poslovni e-mailovi i podaci klijenata zaštićeni?</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p data-i18n="faq3_a">Da. Povezivanje se vrši putem službenih sigurnosnih protokola s minimalno potrebnim ovlastima, a vaša poslovna korespondencija i dokumentacija ne koriste se za treniranje javnih AI modela.</p></details>
+                    <details open><summary><span data-i18n="faq1_q">Što AVA točno radi?</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p data-i18n="faq1_a">AVA je chat asistent za dogovaranje termina. Klijenti kroz razgovor rezerviraju, mijenjaju i otkazuju termine, a AVA ih sprema u Google Kalendar i šalje e-mail obavijest objema stranama.</p></details>
+                    <details><summary><span data-i18n="faq2_q">Mogu li i ja upravljati rasporedom kroz chat?</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p data-i18n="faq2_a">Da. Vlasnici kroz razgovor pregledavaju raspored te mijenjaju ili otkazuju termine, kao da imaju osobnog asistenta.</p></details>
+                    <details><summary><span data-i18n="faq3_q">Što uključuje cijena?</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p data-i18n="faq3_a">Instalacija iznosi 147,50 € (jednokratno, porez uključen), a mjesečna pretplata 10 €.</p></details>
+                    <details><summary><span data-i18n="faq4_q">Koji kalendar AVA koristi?</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p data-i18n="faq4_a">AVA sprema termine u Google Kalendar, a e-mail obavijesti stižu klijentu i vlasniku.</p></details>
                 </div>
             </div>
         </section>
@@ -588,11 +675,11 @@
         <section id="kontakt" class="section" aria-labelledby="kontakt-heading">
             <div class="wrap">
                 <div class="contact">
-                    <h2 id="kontakt-heading" data-i18n="contact_title">Želite rasteretiti e-mail sandučić i kalendar?</h2>
-                    <p data-i18n="contact_desc">Pošaljite nam kratak opis kanala koje koristite (npr. Gmail, Outlook, web upiti) i vrste dogovora koje najčešće vodite. Odgovorit ćemo s konkretnim prijedlogom koraka.</p>
-                    <a class="mail" href="mailto:crobotsystems@gmail.com?subject=Upit%20-%20Automatizacija%20upita%20i%20termina">crobotsystems@gmail.com</a>
+                    <h2 id="kontakt-heading" data-i18n="contact_title">Imate pitanja o AVA-i?</h2>
+                    <p data-i18n="contact_desc">Pošaljite nam kratak opis vašeg poslovanja i načina na koji sada dogovarate termine. Odgovorit ćemo s konkretnim prijedlogom.</p>
+                    <a class="mail" href="mailto:crobotsystems@gmail.com?subject=Upit%20-%20AVA">crobotsystems@gmail.com</a>
                     <div class="actions">
-                        <a class="btn btn-primary" href="mailto:crobotsystems@gmail.com?subject=Upit%20-%20Automatizacija%20upita%20i%20termina" data-i18n="contact_open_mail">Otvori e-poštu</a>
+                        <a class="btn btn-primary" href="mailto:crobotsystems@gmail.com?subject=Upit%20-%20AVA" data-i18n="contact_open_mail">Otvori e-poštu</a>
                         <button type="button" class="btn btn-ghost" id="copy-email-btn" data-i18n="contact_copy_mail" aria-live="polite">Kopiraj adresu</button>
                     </div>
                     <p class="small" data-i18n="contact_footer_note">Zagreb, Hrvatska. Odgovaramo unutar jednog radnog dana.</p>
@@ -603,7 +690,7 @@
 
     <footer>
         <div class="wrap">
-            <div><strong>CrobotLabs</strong><span data-i18n="footer_summary">AI automatizacija upita, termina i e-pošte, Zagreb</span></div>
+            <div><strong>AVA</strong><span data-i18n="footer_summary">by CrobotLabs, Zagreb</span></div>
             <div><a href="mailto:crobotsystems@gmail.com">crobotsystems@gmail.com</a></div>
             <div>&copy; <span id="year">2026</span> CrobotLabs</div>
         </div>
@@ -936,47 +1023,9 @@
                 }
         };
 
-        // Dodatni i dotjerani tekstovi novog dizajna
-        Object.assign(translations.hr, {
-            line_subtitle: 'Potreba za ručnom doradom nacrta',
-            sol1_f1: 'Web, e-mail, chat', sol2_f1: 'Google Calendar, Outlook', sol3_f1: 'Gmail, Microsoft 365',
-            contact_footer_note: 'Zagreb, Hrvatska. Odgovaramo unutar jednog radnog dana.',
-            footer_summary: 'AI automatizacija upita, termina i e-pošte, Zagreb',
-            scatter: 'Raspršite poruke', gather: 'Složite u tjedan',
-            days: ['Pon', 'Uto', 'Sri', 'Čet', 'Pet'],
-            legend_cell: '1 polje = pola sata',
-            desk_title: 'AVA priprema. Vi odlučujete.',
-            desk_lead: 'AVA AI Asistent priprema nacrt. Odaberite poruku, pregledajte odgovor i odobrite ga. Tek tada odgovor odlazi, a potvrđeni termin ulazi u kalendar.',
-            desk_inbox: 'Pristigle poruke', desk_calendar: 'Kalendar, četvrtak', desk_note: 'Simulacija s izmišljenim podacima.', desk_reset: 'Ponovi primjer',
-            desk_wait: 'Nacrt čeka vaše odobrenje', desk_sent: 'Odobreno i poslano', desk_hand: 'Složen upit: potrebna je osoba', desk_taken: 'Razgovor ste preuzeli',
-            desk_approve: 'Odobri i pošalji', desk_take: 'Preuzmi razgovor', desk_free: 'Slobodno',
-            busy: { '09:00': 'Tjedni sastanak tima', '13:00': 'Pauza' },
-            messages: [
-                { from: 'Marija K.', topic: 'Termin', text: 'Dobar dan, imate li slobodan termin u četvrtak poslijepodne za kratke konzultacije?', reply: 'Poštovana Marija, slobodni smo u četvrtak u 15:00. Ako vam odgovara, termin je vaš. Lijep pozdrav!', time: '15:00', event: 'Konzultacije, Marija K.' },
-                { from: 'Ivan P.', topic: 'Cijena i poziv', text: 'Zanima me cijena vaše usluge. Možemo li se čuti u četvrtak ujutro?', reply: 'Poštovani Ivane, cjenik vam šaljemo u privitku. Za razgovor predlažemo četvrtak u 11:00. Lijep pozdrav!', time: '11:00', event: 'Poziv, Ivan P.' },
-                { from: 'Ana B.', topic: 'Reklamacija', text: 'Nisam zadovoljna zadnjom isporukom i želim razgovarati s odgovornom osobom.', reply: 'Sažetak za djelatnika: reklamacija na zadnju isporuku. Klijentica traži razgovor s odgovornom osobom. Automatski odgovor nije poslan.', escalate: true }
-            ]
-        });
-        Object.assign(translations.en, {
-            line_subtitle: 'Drafts that still need manual editing',
-            sol1_f1: 'Web, email, chat', sol2_f1: 'Google Calendar, Outlook', sol3_f1: 'Gmail, Microsoft 365',
-            contact_footer_note: 'Zagreb, Croatia. We reply within one business day.',
-            footer_summary: 'Inquiry, scheduling and email AI automation, Zagreb',
-            scatter: 'Scatter the messages', gather: 'Sort into a week',
-            days: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'],
-            legend_cell: '1 block = half an hour',
-            desk_title: 'AVA prepares. You decide.',
-            desk_lead: 'AVA AI Assistant prepares the draft. Pick a message, review the reply and approve it. Only then does the reply go out and the confirmed slot land in your calendar.',
-            desk_inbox: 'Incoming messages', desk_calendar: 'Calendar, Thursday', desk_note: 'Simulation with made-up data.', desk_reset: 'Restart example',
-            desk_wait: 'Draft waiting for your approval', desk_sent: 'Approved and sent', desk_hand: 'Complex case: a person is needed', desk_taken: 'You took over the conversation',
-            desk_approve: 'Approve and send', desk_take: 'Take over', desk_free: 'Free',
-            busy: { '09:00': 'Weekly team meeting', '13:00': 'Break' },
-            messages: [
-                { from: 'Marija K.', topic: 'Booking', text: 'Hello, do you have a free slot on Thursday afternoon for a short consultation?', reply: 'Dear Marija, we are free on Thursday at 15:00. If that suits you, the slot is yours. Kind regards!', time: '15:00', event: 'Consultation, Marija K.' },
-                { from: 'Ivan P.', topic: 'Pricing and call', text: 'I would like to know your pricing. Could we talk on Thursday morning?', reply: 'Dear Ivan, our price list is attached. We suggest a call on Thursday at 11:00. Kind regards!', time: '11:00', event: 'Call, Ivan P.' },
-                { from: 'Ana B.', topic: 'Complaint', text: 'I am not happy with the last delivery and want to speak with the person in charge.', reply: 'Summary for your team: complaint about the last delivery. The client asks to speak with the person in charge. No automatic reply was sent.', escalate: true }
-            ]
-        });
+                // Tekstovi stranice o AVA-i
+        Object.assign(translations.hr, {"page_title": "AVA | Virtualni asistent za zakazivanje termina | CrobotLabs", "meta_description": "AVA je AI asistent koji dogovara termine s klijentima kroz chat, sprema ih u Google Kalendar i šalje e-mail obavijesti. Instalacija 147,50 €, pretplata 10 € mjesečno.", "og_locale": "hr_HR", "og_title": "AVA — AI asistent za zakazivanje termina", "og_description": "Klijenti rezerviraju, mijenjaju i otkazuju termine kroz chat. Termini se spremaju u Google Kalendar, a e-mail stiže objema stranama.", "twitter_title": "AVA — AI asistent za termine", "twitter_description": "Chat asistent koji dogovara termine i upisuje ih u Google Kalendar. Isprobajte uživo.", "nav_demo": "Demo", "nav_solutions": "Mogućnosti", "nav_analysis": "Uštede", "nav_price": "Cijena", "nav_faq": "Česta pitanja", "nav_contact": "Kontakt", "nav_contact_email": "Kontakt putem e-pošte", "hero_title": "AVA zakazuje termine umjesto vas.", "hero_subtitle": "AVA je virtualni asistent za termine. Klijenti rezerviraju, mijenjaju i otkazuju kroz chat, a termini se sami upisuju u vaš Google Kalendar. Vi rasporedom upravljate razgovorom.", "hero_cta_primary": "Nabavite AVA-u", "hero_cta_secondary": "ISPROBAJ DEMO", "scatter": "Raspršite termine", "gather": "Složite u tjedan", "days": ["Pon", "Uto", "Sri", "Čet", "Pet"], "hero_k1_label": "Klijenti", "hero_k1_val": "Rezervacija, izmjena i otkazivanje kroz chat", "hero_k2_label": "Termini", "hero_k2_val": "Automatski upis u Google Kalendar", "hero_k3_label": "Obavijesti", "hero_k3_val": "E-mail objema stranama", "demo_title": "Isprobajte AVA-u uživo", "demo_lead": "AVA AI Asistent dogovara termine kroz razgovor i sprema ih u Google Kalendar. U ovom primjeru radi za frizerski salon Lana.", "client_title": "Za klijente", "client_1": "Rezervacija termina kroz chat", "client_2": "Promjena ili otkazivanje u istom razgovoru", "client_3": "Obavijest e-mailom", "owner_title": "Za vlasnike", "owner_1": "Brz pregled rasporeda", "owner_2": "Upravljanje terminima kroz chat", "owner_3": "Obavijest e-mailom o promjenama", "try_title": "Ne znate što napisati? Kopirajte primjer:", "prompt_1": "Imate li slobodan termin u četvrtak poslijepodne?", "prompt_2": "Želim pomaknuti svoj termin na petak.", "prompt_3": "Želim otkazati svoj termin.", "prompt_copied": "Kopirano. Zalijepite poruku u chat.", "prompt_failed": "Kopiranje nije uspjelo. Upišite poruku u chat.", "chat_sub": "Frizerski salon Lana, rezervacije", "chat_open": "Otvori zasebno", "demo_note": "Ovo je živi demo povezan sa stvarnim asistentom. Nemojte unositi osjetljive podatke.", "solutions_title": "Što AVA radi za vas", "solutions_subtitle": "Jedan asistent, tri posla: rezervacije, raspored i obavijesti.", "sol1_title": "Rezervacije kroz razgovor", "sol1_desc": "Klijent napiše kada mu odgovara, a AVA dogovara termin u chatu. Bez poziva i čekanja.", "sol1_b1": "Dostupna 24/7", "sol1_b2": "Termin se odmah sprema u Google Kalendar", "sol1_f1": "Chat", "sol1_f2": "24/7", "sol2_title": "Raspored pod vašom kontrolom", "sol2_desc": "Vlasnici kroz chat pregledavaju raspored te mijenjaju ili otkazuju termine, kao da imaju osobnog asistenta.", "sol2_b1": "Brz pregled rasporeda", "sol2_b2": "Promjena i otkazivanje kroz razgovor", "sol2_f1": "Google Kalendar", "sol2_f2": "Samo slobodni termini", "sol3_title": "Obavijesti objema stranama", "sol3_desc": "Svaka rezervacija, promjena ili otkazivanje javlja se e-mailom i klijentu i vlasniku.", "sol3_b1": "Potvrda nakon rezervacije", "sol3_b2": "Obavijest kod izmjena i otkazivanja", "sol3_f1": "E-mail", "sol3_f2": "Automatski", "analysis_title": "Koliko sati odlazi na dogovaranje termina", "analysis_subtitle": "Telefoni, poruke i podsjetnici oduzimaju radni tjedan. Odaberite djelatnost za okvirni prikaz razlike.", "sc_inquiries": "Saloni", "sc_scheduling": "Ordinacije i studiji", "sc_email": "Servisi i obrt", "legend_manual": "Ručni rad", "legend_ai": "Uz AVA-u", "legend_cell": "1 polje = pola sata", "bar_footnote": "* Okvirni prikaz, ne jamstvo rezultata.", "bar_unit": "Jedinica: sati / tjedno", "line_title": "Postupno uhodavanje kroz 8 dana", "line_subtitle": "Potreba za ručnim ispravcima", "line_note": "U prvim danima prilagođavamo usluge, trajanja i pauze prema stvarnim razgovorima. Što je asistent bolje podešen, to je manje ručnih ispravaka.", "approach_title": "Od narudžbe do prvog termina", "approach_subtitle": "Svako poslovanje ima svoje usluge, radno vrijeme i pravila zakazivanja. AVA se podešava prema vašima.", "privacy_title": "Obavijesti na e-mail", "privacy_desc": "Svaka rezervacija, promjena ili otkazivanje javlja se e-mailom i klijentu i vama.", "step1_title": "Povezujemo Google Kalendar", "step1_desc": "Instalacija obuhvaća spajanje asistenta s vašim Google Kalendarom i e-mailom za obavijesti.", "step2_title": "Podešavamo AVA-u prema vama", "step2_desc": "Unosimo vaše usluge, radno vrijeme i pravila zakazivanja da asistent razgovara kao vaš salon ili usluga.", "step3_title": "Pokrećemo i vi upravljate chatom", "step3_desc": "Klijenti rezerviraju kroz chat, a vi raspored pregledavate i mijenjate razgovorom.", "buy_title": "Nabavite AVA-u", "buy_lead": "Jednokratna instalacija i mjesečna pretplata.", "buy_i1": "Chat asistent za klijente i vlasnike", "buy_i2": "Spremanje termina u Google Kalendar", "buy_i3": "E-mail obavijesti objema stranama", "buy_i4": "Instalacija i podešavanje", "buy_name": "Get AVA", "buy_p1": "147,50 €", "buy_l1": "jednokratna instalacija", "buy_p2": "10 €", "buy_l2": "mjesečna pretplata", "buy_btn": "Naruči AVA-u", "buy_subject": "Narudžba: Get AVA", "buy_note": "Cijena instalacije uključuje porez.", "faq_title": "Česta pitanja o AVA-i", "faq_subtitle": "Kratki odgovori prije nego što počnemo.", "contact_title": "Imate pitanja o AVA-i?", "contact_desc": "Pošaljite nam kratak opis vašeg poslovanja i načina na koji sada dogovarate termine. Odgovorit ćemo s konkretnim prijedlogom.", "contact_open_mail": "Otvori e-poštu", "contact_copy_mail": "Kopiraj adresu", "contact_copied": "Kopirano!", "contact_footer_note": "Zagreb, Hrvatska. Odgovaramo unutar jednog radnog dana.", "footer_summary": "by CrobotLabs, Zagreb", "fab_book": "Zakaži poziv", "fab_close": "Zatvori", "faq1_q": "Što AVA točno radi?", "faq1_a": "AVA je chat asistent za dogovaranje termina. Klijenti kroz razgovor rezerviraju, mijenjaju i otkazuju termine, a AVA ih sprema u Google Kalendar i šalje e-mail obavijest objema stranama.", "faq2_q": "Mogu li i ja upravljati rasporedom kroz chat?", "faq2_a": "Da. Vlasnici kroz razgovor pregledavaju raspored te mijenjaju ili otkazuju termine, kao da imaju osobnog asistenta.", "faq3_q": "Što uključuje cijena?", "faq3_a": "Instalacija iznosi 147,50 € (jednokratno, porez uključen), a mjesečna pretplata 10 €.", "faq4_q": "Koji kalendar AVA koristi?", "faq4_a": "AVA sprema termine u Google Kalendar, a e-mail obavijesti stižu klijentu i vlasniku.", "scenarios": {"upiti": {"title": "Saloni i frizerski studiji", "subtitle": "Okvirna raspodjela 12 radnih sati tjedno na dogovaranje termina", "bars": [{"task": "Telefonske rezervacije", "manual": 5, "ai": 0.5}, {"task": "Promjene i otkazivanja", "manual": 4, "ai": 0.5}, {"task": "Podsjetnici klijentima", "manual": 3, "ai": 0.5}], "curve": [{"week": "D 1", "editRate": 90}, {"week": "D 2", "editRate": 64}, {"week": "D 3", "editRate": 44}, {"week": "D 4", "editRate": 30}, {"week": "D 5", "editRate": 22}, {"week": "D 6", "editRate": 17}, {"week": "D 7", "editRate": 14}, {"week": "D 8", "editRate": 12}]}, "termini": {"title": "Ordinacije i studiji", "subtitle": "Okvirna raspodjela 14 radnih sati tjedno na dogovaranje termina", "bars": [{"task": "Telefonske rezervacije", "manual": 6, "ai": 1}, {"task": "Promjene i otkazivanja", "manual": 4.5, "ai": 1}, {"task": "Podsjetnici klijentima", "manual": 3.5, "ai": 0.5}], "curve": [{"week": "D 1", "editRate": 85}, {"week": "D 2", "editRate": 52}, {"week": "D 3", "editRate": 34}, {"week": "D 4", "editRate": 20}, {"week": "D 5", "editRate": 15}, {"week": "D 6", "editRate": 11}, {"week": "D 7", "editRate": 9}, {"week": "D 8", "editRate": 8}]}, "email": {"title": "Servisi i obrt", "subtitle": "Okvirna raspodjela 10 radnih sati tjedno na dogovaranje termina", "bars": [{"task": "Dogovor porukama", "manual": 4.5, "ai": 0.5}, {"task": "Provjera kalendara", "manual": 3, "ai": 0.5}, {"task": "Potvrde i podsjetnici", "manual": 2.5, "ai": 0.5}], "curve": [{"week": "D 1", "editRate": 92}, {"week": "D 2", "editRate": 68}, {"week": "D 3", "editRate": 48}, {"week": "D 4", "editRate": 34}, {"week": "D 5", "editRate": 25}, {"week": "D 6", "editRate": 19}, {"week": "D 7", "editRate": 16}, {"week": "D 8", "editRate": 14}]}}});
+        Object.assign(translations.en, {"page_title": "AVA | AI Appointment Booking Assistant | CrobotLabs", "meta_description": "AVA is an AI assistant that books appointments with clients through chat, saves them to Google Calendar and sends email notifications. €147.50 setup, €10 per month.", "og_locale": "en_US", "og_title": "AVA — AI appointment booking assistant", "og_description": "Clients book, change and cancel appointments through chat. Slots land in Google Calendar and both sides get an email.", "twitter_title": "AVA — AI appointment assistant", "twitter_description": "A chat assistant that books appointments and writes them to Google Calendar. Try it live.", "nav_demo": "Demo", "nav_solutions": "Features", "nav_analysis": "Savings", "nav_price": "Pricing", "nav_faq": "FAQ", "nav_contact": "Contact", "nav_contact_email": "Contact via email", "hero_title": "AVA books your appointments for you.", "hero_subtitle": "AVA is a virtual assistant for appointments. Clients book, change and cancel through chat, and appointments write themselves into your Google Calendar. You manage the schedule by chatting.", "hero_cta_primary": "Get AVA", "hero_cta_secondary": "TRY DEMO", "scatter": "Scatter the slots", "gather": "Sort into a week", "days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "hero_k1_label": "Clients", "hero_k1_val": "Book, change and cancel through chat", "hero_k2_label": "Appointments", "hero_k2_val": "Saved to Google Calendar automatically", "hero_k3_label": "Notifications", "hero_k3_val": "Email to both sides", "demo_title": "Try AVA live", "demo_lead": "AVA AI Assistant books appointments through conversation and saves them to Google Calendar. In this example it works for a Croatian hair salon, Lana.", "client_title": "For clients", "client_1": "Book an appointment through chat", "client_2": "Change or cancel in the same conversation", "client_3": "Email notification", "owner_title": "For owners", "owner_1": "Quick view of the schedule", "owner_2": "Manage appointments through chat", "owner_3": "Email notification about changes", "try_title": "Not sure what to write? Copy a Croatian example:", "prompt_1": "Imate li slobodan termin u četvrtak poslijepodne?", "prompt_2": "Želim pomaknuti svoj termin na petak.", "prompt_3": "Želim otkazati svoj termin.", "prompt_copied": "Copied. Paste it into the chat.", "prompt_failed": "Copying failed. Type the message into the chat.", "chat_sub": "Lana hair salon, bookings", "chat_open": "Open separately", "demo_note": "This is a live demo connected to a real assistant. Please do not enter sensitive data.", "solutions_title": "What AVA does for you", "solutions_subtitle": "One assistant, three jobs: bookings, schedule and notifications.", "sol1_title": "Bookings through conversation", "sol1_desc": "A client writes when it suits them and AVA arranges the appointment in chat. No calls, no waiting.", "sol1_b1": "Available 24/7", "sol1_b2": "Appointment saved to Google Calendar right away", "sol1_f1": "Chat", "sol1_f2": "24/7", "sol2_title": "A schedule you control", "sol2_desc": "Owners check the schedule and change or cancel appointments through chat, as if they had a personal assistant.", "sol2_b1": "Quick view of the schedule", "sol2_b2": "Change and cancel by conversation", "sol2_f1": "Google Calendar", "sol2_f2": "Free slots only", "sol3_title": "Notifications to both sides", "sol3_desc": "Every booking, change or cancellation is emailed to the client and to the owner.", "sol3_b1": "Confirmation after booking", "sol3_b2": "Notice on changes and cancellations", "sol3_f1": "Email", "sol3_f2": "Automatic", "analysis_title": "How many hours go into scheduling", "analysis_subtitle": "Phone calls, messages and reminders eat into the workweek. Pick a line of business for an illustrative comparison.", "sc_inquiries": "Salons", "sc_scheduling": "Clinics and studios", "sc_email": "Repair and trades", "legend_manual": "Manual work", "legend_ai": "With AVA", "legend_cell": "1 block = half an hour", "bar_footnote": "* Illustrative breakdown, not a guaranteed result.", "bar_unit": "Unit: hours / week", "line_title": "Gradual ramp-up over 8 days", "line_subtitle": "Need for manual corrections", "line_note": "In the first days we adjust services, durations and breaks based on real conversations. The better tuned the assistant, the fewer manual fixes.", "approach_title": "From order to first appointment", "approach_subtitle": "Every business has its own services, working hours and booking rules. AVA is set up around yours.", "privacy_title": "Email notifications", "privacy_desc": "Every booking, change or cancellation is emailed to both the client and you.", "step1_title": "We connect Google Calendar", "step1_desc": "Setup covers linking the assistant to your Google Calendar and to email for notifications.", "step2_title": "We tune AVA to your business", "step2_desc": "We enter your services, working hours and booking rules so the assistant talks like your salon or service.", "step3_title": "We launch, you manage by chat", "step3_desc": "Clients book through chat, and you check and change the schedule by conversation.", "buy_title": "Get AVA", "buy_lead": "A one-time setup and a monthly subscription.", "buy_i1": "Chat assistant for clients and owners", "buy_i2": "Appointments saved to Google Calendar", "buy_i3": "Email notifications to both sides", "buy_i4": "Setup and configuration", "buy_name": "Get AVA", "buy_p1": "€147.50", "buy_l1": "one-time setup", "buy_p2": "€10", "buy_l2": "per month", "buy_btn": "Order AVA", "buy_subject": "Order: Get AVA", "buy_note": "The setup price includes tax.", "faq_title": "Questions about AVA", "faq_subtitle": "Short answers before we start.", "contact_title": "Questions about AVA?", "contact_desc": "Send us a short description of your business and how you book appointments today. We will reply with a concrete proposal.", "contact_open_mail": "Open email", "contact_copy_mail": "Copy address", "contact_copied": "Copied!", "contact_footer_note": "Zagreb, Croatia. We reply within one business day.", "footer_summary": "by CrobotLabs, Zagreb", "fab_book": "Book a call", "fab_close": "Close", "faq1_q": "What exactly does AVA do?", "faq1_a": "AVA is a chat assistant for booking appointments. Clients book, change and cancel through conversation, and AVA saves them to Google Calendar and emails both sides.", "faq2_q": "Can I manage the schedule through chat too?", "faq2_a": "Yes. Owners check the schedule and change or cancel appointments through conversation, as if they had a personal assistant.", "faq3_q": "What does the price include?", "faq3_a": "Setup is €147.50 (one-time, tax included) and the monthly subscription is €10.", "faq4_q": "Which calendar does AVA use?", "faq4_a": "AVA saves appointments to Google Calendar, and email notifications reach both the client and the owner.", "scenarios": {"upiti": {"title": "Salons and hair studios", "subtitle": "Illustrative breakdown of 12 weekly hours spent on scheduling", "bars": [{"task": "Phone bookings", "manual": 5, "ai": 0.5}, {"task": "Changes and cancellations", "manual": 4, "ai": 0.5}, {"task": "Client reminders", "manual": 3, "ai": 0.5}], "curve": [{"week": "D 1", "editRate": 90}, {"week": "D 2", "editRate": 64}, {"week": "D 3", "editRate": 44}, {"week": "D 4", "editRate": 30}, {"week": "D 5", "editRate": 22}, {"week": "D 6", "editRate": 17}, {"week": "D 7", "editRate": 14}, {"week": "D 8", "editRate": 12}]}, "termini": {"title": "Clinics and studios", "subtitle": "Illustrative breakdown of 14 weekly hours spent on scheduling", "bars": [{"task": "Phone bookings", "manual": 6, "ai": 1}, {"task": "Changes and cancellations", "manual": 4.5, "ai": 1}, {"task": "Client reminders", "manual": 3.5, "ai": 0.5}], "curve": [{"week": "D 1", "editRate": 85}, {"week": "D 2", "editRate": 52}, {"week": "D 3", "editRate": 34}, {"week": "D 4", "editRate": 20}, {"week": "D 5", "editRate": 15}, {"week": "D 6", "editRate": 11}, {"week": "D 7", "editRate": 9}, {"week": "D 8", "editRate": 8}]}, "email": {"title": "Repair and trades", "subtitle": "Illustrative breakdown of 10 weekly hours spent on scheduling", "bars": [{"task": "Arranging by message", "manual": 4.5, "ai": 0.5}, {"task": "Checking the calendar", "manual": 3, "ai": 0.5}, {"task": "Confirmations and reminders", "manual": 2.5, "ai": 0.5}], "curve": [{"week": "D 1", "editRate": 92}, {"week": "D 2", "editRate": 68}, {"week": "D 3", "editRate": 48}, {"week": "D 4", "editRate": 34}, {"week": "D 5", "editRate": 25}, {"week": "D 6", "editRate": 19}, {"week": "D 7", "editRate": 16}, {"week": "D 8", "editRate": 14}]}}});
 
         const $ = s => document.querySelector(s);
         const $$ = s => [...document.querySelectorAll(s)];
@@ -995,7 +1044,8 @@
         const ctx = canvas.getContext('2d');
         const COLS = 5, ROWS = 7, PX = 9, PY = 6;
         // [dan, red, trajanje, boja]
-        const booked = [[0,0,2,1],[0,3,1,0],[0,5,2,2],[1,1,2,0],[1,4,2,1],[2,0,1,2],[2,2,3,1],[3,1,1,1],[3,3,2,2],[3,6,1,0],[4,0,2,0],[4,3,1,1]];
+        const booked = [[0,0,2,1],[0,3,1,4],[0,5,2,2],[1,1,2,0],[1,4,2,1],[2,0,1,2],[2,2,3,4],[3,1,1,1],[3,3,2,2],[3,6,1,0],[4,0,2,0],[4,3,1,4]];
+        const waves = [];
         let particles = [], palette = [], W = 0, H = 0, box = {}, mix = 0, chaos = false, started = null, raf = 0, visible = true;
         const mouse = { x: -999, y: -999, tx: 0, ty: 0 };
         let tiltX = 0, tiltY = 0;
@@ -1025,7 +1075,7 @@
 
         function readPalette() {
             const s = getComputedStyle(root);
-            palette = ['--blue', '--teal', '--amber', '--line-2'].map(n => s.getPropertyValue(n).trim());
+            palette = ['--blue', '--teal', '--amber', '--line-2', '--pink'].map(n => s.getPropertyValue(n).trim());
         }
 
         function sizeCanvas() {
@@ -1054,9 +1104,10 @@
                 return [box.x + x1 * k, box.y + y1 * k, k];
             };
             ctx.clearRect(0, 0, W, H);
-            const dark = root.getAttribute('data-theme') === 'dark';
+            const dark = root.getAttribute('data-theme') !== 'light';
             ctx.globalCompositeOperation = dark ? 'lighter' : 'source-over';
             let last = -1;
+            while (waves.length && time - waves[0].t > 2.4) waves.shift();
             for (const p of particles) {
                 let m = Math.max(0, Math.min(1, (mix - p.d) / .55));
                 m = m * m * (3 - 2 * m);
@@ -1071,10 +1122,17 @@
                 // odmicanje od pokazivača
                 const dx = x - mouse.x, dy = y - mouse.y, dist = Math.hypot(dx, dy);
                 const push = !still && dist < 90 ? (90 - dist) * .55 / (dist || 1) : 0;
-                p.ox += (dx * push - p.ox) * .12; p.oy += (dy * push - p.oy) * .12;
+                let tx = dx * push, ty = dy * push;
+                for (const w of waves) {
+                    const wd = Math.hypot(x - w.x, y - w.y), band = Math.abs(wd - (time - w.t) * 420);
+                    if (band < 50) { const f = (1 - band / 50) * 26 * Math.max(0, 1 - (time - w.t) / 2.4); tx += (x - w.x) / (wd || 1) * f; ty += (y - w.y) / (wd || 1) * f; }
+                }
+                p.ox += (tx - p.ox) * .12; p.oy += (ty - p.oy) * .12;
+                const wave = still ? 0 : .5 + .5 * Math.sin(p.u * 7 - time * 1.7);
+                const beam = still ? 0 : Math.max(0, 1 - Math.abs(((time * .16) % 1.5 - .25) - (p.u + .5)) * 9);
                 if (p.c !== last) { ctx.fillStyle = palette[p.c]; last = p.c; }
-                ctx.globalAlpha = (p.c === 3 ? .75 : .9) * (.62 + .38 * m);
-                const size = (p.s + (1 - m) * .9) * k;
+                ctx.globalAlpha = Math.min(1, (p.c === 3 ? .7 : .85) * (.62 + .38 * m) * (.8 + .2 * wave) + beam * .4 * m);
+                const size = (p.s + (1 - m) * .9 + beam * 1.3 * m) * k;
                 ctx.fillRect(x + p.ox - size / 2, y + p.oy - size / 2, size, size);
             }
             ctx.globalCompositeOperation = 'source-over';
@@ -1102,6 +1160,12 @@
             mouse.tx = mouse.x / r.width - .5; mouse.ty = mouse.y / r.height - .5;
         });
         hero.addEventListener('pointerleave', () => { mouse.x = mouse.y = -999; mouse.tx = mouse.ty = 0; });
+        hero.addEventListener('pointerdown', e => {
+            if (reduced.matches || e.target.closest('a, button')) return;
+            const r = canvas.getBoundingClientRect();
+            waves.push({ x: e.clientX - r.left, y: e.clientY - r.top, t: performance.now() / 1000 });
+            wake();
+        });
         $('#scatter').addEventListener('click', e => {
             chaos = !chaos;
             e.currentTarget.setAttribute('aria-pressed', String(chaos));
@@ -1113,57 +1177,28 @@
         reduced.addEventListener('change', wake);
         new ResizeObserver(() => { sizeCanvas(); wake(); }).observe(hero);
 
-        /* ---------- Interaktivni stol s porukama ---------- */
-        let current = 0, typing = 0, fresh = null;
-        const approved = new Set();
-
         function el(tag, props = {}, ...children) {
             const node = Object.assign(document.createElement(tag), props);
             node.append(...children);
             return node;
         }
 
-        function renderDesk(animate) {
-            const d = t(), m = d.messages[current], done = approved.has(current);
-            const focused = document.activeElement && document.activeElement.dataset.msg;
-            $('#desk-list').replaceChildren(...d.messages.map((x, i) => {
-                const b = el('button', { type: 'button', className: 'msg' + (approved.has(i) ? ' done' : '') },
-                    el('strong', {}, `${x.from}: ${x.topic}`, el('span', { className: 'dot' })),
-                    el('small', {}, x.text));
-                b.dataset.msg = i;
-                b.setAttribute('aria-pressed', String(i === current));
-                b.onclick = () => { current = i; fresh = null; renderDesk(true); };
-                return b;
-            }));
-            if (focused !== undefined && focused !== null) $(`[data-msg="${focused}"]`).focus({ preventScroll: true });
-            $('#desk-from').textContent = `${m.from}: ${m.topic}`;
-            $('#desk-quote').textContent = m.text;
-            $('#desk-box').classList.toggle('sent', done);
-            $('#desk-status').textContent = m.escalate ? (done ? d.desk_taken : d.desk_hand) : (done ? d.desk_sent : d.desk_wait);
-            const approve = $('#desk-approve');
-            approve.textContent = m.escalate ? d.desk_take : d.desk_approve;
-            approve.disabled = done;
-
-            clearInterval(typing);
-            const out = $('#desk-reply');
-            if (animate && !done && !reduced.matches) {
-                let n = 0;
-                out.textContent = '';
-                typing = setInterval(() => { n += 3; out.textContent = m.reply.slice(0, n); if (n >= m.reply.length) clearInterval(typing); }, 18);
-            } else out.textContent = m.reply;
-
-            $('#desk-week').replaceChildren(...['09:00', '11:00', '13:00', '15:00', '17:00'].map(time => {
-                const i = d.messages.findIndex((x, n) => x.time === time && approved.has(n));
-                const cls = i > -1 ? (i === fresh ? 'slot new' : 'slot busy') : d.busy[time] ? 'slot busy' : 'slot';
-                return el('div', { className: cls }, el('span', {}, time),
-                    el('div', {}, i > -1 ? d.messages[i].event : d.busy[time] || d.desk_free));
-            }));
+        async function copyText(text) {
+            try { await navigator.clipboard.writeText(text); return true; } catch (_) {}
+            const area = el('textarea', { value: text, readOnly: true });
+            area.style.cssText = 'position:fixed;left:-9999px';
+            document.body.append(area); area.select();
+            let ok = false;
+            try { ok = document.execCommand('copy'); } catch (_) {}
+            area.remove();
+            return ok;
         }
 
-        $('#desk-approve').addEventListener('click', () => {
-            approved.add(current); fresh = current; renderDesk(false);
-        });
-        $('#desk-reset').addEventListener('click', () => { approved.clear(); current = 0; fresh = null; renderDesk(true); });
+        /* ---------- Primjeri poruka za živi demo ---------- */
+        $$('[data-prompt]').forEach(b => b.addEventListener('click', async () => {
+            const ok = await copyText(b.dataset.prompt);
+            $('#prompt-status').textContent = ok ? t().prompt_copied : t().prompt_failed;
+        }));
 
         /* ---------- Usporedba sati ---------- */
         const fmt = n => n.toLocaleString(lang === 'hr' ? 'hr-HR' : 'en-US', { maximumFractionDigits: 1 }) + ' h';
@@ -1208,7 +1243,7 @@
                 return `${s} C${mid},${qy} ${mid},${py} ${px},${py}`;
             }, '');
             host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="${t().line_subtitle}">
-                <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--teal);stop-opacity:.32"/><stop offset="1" style="stop-color:var(--teal);stop-opacity:0"/></linearGradient></defs>
+                <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--blue);stop-opacity:.45"/><stop offset="1" style="stop-color:var(--pink);stop-opacity:0"/></linearGradient><linearGradient id="stroke" gradientUnits="userSpaceOnUse" x1="${L}" y1="0" x2="${W - R}" y2="0"><stop offset="0" style="stop-color:var(--pink)"/><stop offset=".45" style="stop-color:var(--blue)"/><stop offset="1" style="stop-color:var(--teal)"/></linearGradient></defs>
                 ${[0, 25, 50, 75, 100].map(v => `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="0" y="${y(v) + 4}">${v}%</text>`).join('')}
                 <path d="${path} L${x(data.length - 1)},${y(0)} L${L},${y(0)} Z" fill="url(#fade)"/>
                 <path class="curve" pathLength="1" d="${path}"/>
@@ -1253,7 +1288,7 @@
         const fabLabel = () => { $('#crobot-fab-label').textContent = drawer.classList.contains('open') ? t().fab_close : t().fab_book; };
         const setDrawer = open => { drawer.classList.toggle('open', open); fab.setAttribute('aria-expanded', String(open)); fabLabel(); onScroll(); };
         fab.addEventListener('click', () => setDrawer(!drawer.classList.contains('open')));
-        $('#open-call-from-hero').addEventListener('click', () => setDrawer(true));
+        $('#open-call-from-hero').addEventListener('click', () => $('#kupnja').scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth' }));
         addEventListener('keydown', e => {
             if (e.key !== 'Escape') return;
             if (drawer.classList.contains('open')) { setDrawer(false); fab.focus(); }
@@ -1263,19 +1298,17 @@
         const copyBtn = $('#copy-email-btn');
         let copyTimer;
         copyBtn.addEventListener('click', async () => {
-            const addr = 'crobotsystems@gmail.com';
-            let ok = false;
-            try { await navigator.clipboard.writeText(addr); ok = true; } catch (_) {
-                const area = el('textarea', { value: addr, readOnly: true });
-                area.style.cssText = 'position:fixed;left:-9999px';
-                document.body.append(area); area.select();
-                try { ok = document.execCommand('copy'); } catch (_) {}
-                area.remove();
-            }
+            const ok = await copyText('crobotsystems@gmail.com');
             if (!ok) return;
             copyBtn.textContent = t().contact_copied;
             clearTimeout(copyTimer);
             copyTimer = setTimeout(() => { copyBtn.textContent = t().contact_copy_mail; }, 2000);
+        });
+
+
+        /* ---------- Narudžba AVA-e ---------- */
+        $('#buy-btn').addEventListener('click', () => {
+            location.href = 'mailto:crobotsystems@gmail.com?subject=' + encodeURIComponent(t().buy_subject);
         });
 
         /* ---------- Jezik i tema ---------- */
@@ -1290,15 +1323,15 @@
             $$('[data-i18n]').forEach(n => { const v = d[n.dataset.i18n]; if (v !== undefined) n.textContent = v; });
             if (chaos) $('#scatter').textContent = d.gather;
             $$('[data-lang-choice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.langChoice === lang)));
-            fabLabel(); renderDesk(false); renderHours(); renderCurve();
+            fabLabel(); $('#prompt-status').textContent = ''; renderHours(); renderCurve();
             sizeCanvas(); wake();
         }
 
         function setTheme(name) {
-            const theme = name === 'light' ? 'light' : 'dark';
+            const theme = ['light', 'sunset', 'ocean'].includes(name) ? name : 'dark';
             root.setAttribute('data-theme', theme);
             store.set('crobotlabs-theme', theme);
-            $('#meta-theme-color').setAttribute('content', theme === 'light' ? '#eef4f3' : '#000000');
+            $('#meta-theme-color').setAttribute('content', ({ light: '#f6f4ff', sunset: '#0d0206', ocean: '#00060f' })[theme] || '#000000');
             $$('[data-theme-choice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.themeChoice === theme)));
             readPalette(); wake();
         }
